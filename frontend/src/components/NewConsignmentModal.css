@@ -1,0 +1,225 @@
+
+.consignment-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(22, 35, 44, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 9999;
+}
+
+.consignment-modal {
+    background: #fcfbf8;
+    color: #17242c;
+    width: 640px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 8px;
+    border-top: 5px solid #f58220;
+    padding: 28px;
+    box-sizing: border-box;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.consignment-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dedbd5;
+}
+
+.consignment-header h2 {
+    margin: 0 0 8px;
+    font-size: 26px;
+}
+
+.consignment-header p {
+    margin: 0;
+    color: #647078;
+    font-size: 14px;
+}
+
+.consignment-close {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: #17242c;
+}
+
+.consignment-modal h4 {
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-size: 11px;
+    color: #647078;
+    margin: 24px 0 14px;
+}
+
+.consignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.consignment-modal label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.consignment-modal input,
+.consignment-modal select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d4d1cb;
+    border-radius: 4px;
+    background: white;
+    color: #17242c;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.consignment-modal input:focus,
+.consignment-modal select:focus {
+    outline: 2px solid #f58220;
+    outline-offset: 1px;
+}
+
+.consignment-summary {
+    background: #f0ede7;
+    border-left: 4px solid #f58220;
+    padding: 16px;
+    margin: 18px 0;
+    font-size: 13px;
+}
+
+.consignment-summary p {
+    margin: 9px 0 0;
+}
+
+.consignment-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.consignment-primary,
+.consignment-secondary {
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.consignment-primary {
+    background: #f58220;
+    color: #17242c;
+    border: 1px solid #f58220;
+}
+
+.consignment-primary:hover {
+    background: #e67414;
+}
+
+.consignment-secondary {
+    background: transparent;
+    border: 1px solid #c9c6c0;
+    color: #17242c;
+}
+
+.consignment-primary:disabled,
+.consignment-secondary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.consignment-error {
+    color: #a52222;
+    background: #fce8e8;
+    padding: 12px;
+    border-radius: 4px;
+    margin: 12px 0;
+}
+
+.shipment-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 24px 0;
+}
+
+.shipment-search {
+    padding: 12px;
+    border: 1px solid #d4d1cb;
+    border-radius: 4px;
+    min-width: 260px;
+}
+
+.shipment-table-container {
+    background: #fcfbf8;
+    border: 1px solid #dedbd5;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.shipment-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+.shipment-table th {
+    background: #17242c;
+    color: white;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.shipment-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e5e1db;
+}
+
+.shipment-table tbody tr:hover {
+    background: #f5f1eb;
+}
+
+.shipment-status {
+    background: #fff0dc;
+    color: #98500d;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.shipment-success {
+    background: #e7f3eb;
+    color: #24683c;
+    padding: 14px;
+    border-radius: 4px;
+    margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+    .consignment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .consignment-modal {
+        padding: 18px;
+    }
+}
